@@ -1,0 +1,11 @@
+data/
+dataset/
+models/
+*.h5
+*.pt
+*.pth
+*.pkl
+*.zip
+*.tar
+*.jpg
+*.png
