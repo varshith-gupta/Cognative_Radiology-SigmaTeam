@@ -1,0 +1,97 @@
+{
+  "patient_info": {
+    "age": "54",
+    "gender": "M",
+    "symptoms": "Severe chest pain",
+    "clinical_history": "54 M with Severe chest pain. Fatigue and weakness",
+    "image_path": "patient_001.png"
+  },
+  "health_assessment": {
+    "score": 0,
+    "status": "Critical",
+    "findings": "normal chest <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>.",
+    "impression": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>."
+  },
+  "detected_conditions": [
+    {
+      "disease": "Atelectasis",
+      "probability": 0.4946931004524231,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Cardiomegaly",
+      "probability": 0.49564677476882935,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Consolidation",
+      "probability": 0.49436450004577637,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Edema",
+      "probability": 0.4955114722251892,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Enlarged Cardiomediastinum",
+      "probability": 0.4961238205432892,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Fracture",
+      "probability": 0.4957420527935028,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Lung Lesion",
+      "probability": 0.49554726481437683,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Lung Opacity",
+      "probability": 0.49495843052864075,
+      "severity": "Medium"
+    },
+    {
+      "disease": "No Finding",
+      "probability": 0.4965639114379883,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Pleural Effusion",
+      "probability": 0.49549341201782227,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Pleural Other",
+      "probability": 0.4953784942626953,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Pneumonia",
+      "probability": 0.4954807460308075,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Pneumothorax",
+      "probability": 0.49572885036468506,
+      "severity": "Medium"
+    },
+    {
+      "disease": "Support Devices",
+      "probability": 0.4962601065635681,
+      "severity": "Medium"
+    }
+  ],
+  "system_info": {
+    "model": "BrainDead Cognitive Radiology",
+    "modules": [
+      "PRO-FA",
+      "MIX-MLP",
+      "RCTA"
+    ],
+    "generated_at": "2026-02-08 22:21:52",
+    "confidence": "AI-assisted diagnosis (for clinical correlation)"
+  }
+}
